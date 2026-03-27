@@ -1,0 +1,13 @@
+1. Create a Series of numbers [10, 20, 30, 40, 50]. Print the Series.
+2. Create a Series with custom index: [100, 200, 300] and index ['a','b','c']
+3.Filter the Series to show elements greater than 25.
+4.Create a Series [1, None, 3, None, 5] and fill missing values with 0.
+5.Find the sum, mean, maximum, and minimum of a Series [5, 10, 15, 20, 25]
+6.Print all students with Marks greater than 90
+7.Drop the column Grade from the DataFrame.
+8.Sort the DataFrame by Age in ascending order.
+9.Group the DataFrame by Grade and find the average Marks.
+10.Filter the Series to show numbers divisible by 3.
+11.Create two Series [1,2,3,4,5] and [5,4,3,2,1]. Perform element-wise multiplication
+12.Create a Series of 20 random integers between 1–100. Count numbers divisible by 5
+13.Create a DataFrame of 3 students with marks in 3 subjects. Add total and average columns
